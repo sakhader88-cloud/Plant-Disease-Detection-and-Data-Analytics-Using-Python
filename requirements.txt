@@ -1,0 +1,4 @@
+functions-framework
+numpy
+pillow
+tflite-runtime
